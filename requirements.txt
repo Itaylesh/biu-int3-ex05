@@ -1,0 +1,5 @@
+# AI Marketing Campaign Crew (group: biu-int3)
+# Requires Python 3.10+
+
+crewai>=0.86.0,<1.0.0
+python-dotenv>=1.0.0
